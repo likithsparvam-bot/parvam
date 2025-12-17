@@ -1,0 +1,86 @@
+[
+  {
+    "id": "1762947850972",
+    "name": "liki fam",
+    "email": "shettylikith790@gmail.com",
+    "company": "ibm",
+    "phone": "08050036887",
+    "selectedDate": "",
+    "selectedTime": "10:00",
+    "consultationType": "technical",
+    "message": "hello",
+    "submittedAt": "2025-11-12T11:44:10.972Z"
+  },
+  {
+    "id": "1762948538149",
+    "name": "liki fam",
+    "email": "shettylikith790@gmail.com",
+    "company": "ibm",
+    "phone": "08050036887",
+    "selectedDate": "2025-11-20",
+    "selectedTime": "14:00",
+    "consultationType": "demo",
+    "message": "srushty",
+    "submittedAt": "2025-11-12T11:55:38.149Z"
+  },
+  {
+    "id": "1763362202812",
+    "name": "liki fam",
+    "email": "shettylikith790@gmail.com",
+    "company": "ibm",
+    "phone": "08050036887",
+    "selectedDate": "2025-11-20",
+    "selectedTime": "14:00",
+    "consultationType": "strategy",
+    "message": "hello",
+    "submittedAt": "2025-11-17T06:50:02.812Z"
+  },
+  {
+    "id": "1764235778355",
+    "name": "liki fam",
+    "email": "shettylikith790@gmail.com",
+    "company": "ibm",
+    "phone": "08050036887",
+    "selectedDate": "2025-11-30",
+    "selectedTime": "16:00",
+    "consultationType": "strategy",
+    "message": "hggchgfj",
+    "submittedAt": "2025-11-27T09:29:38.355Z"
+  },
+  {
+    "id": "1764680498877",
+    "name": "liki fam",
+    "email": "shettylikith790@gmail.com",
+    "company": "ibm",
+    "phone": "08050036887",
+    "selectedDate": "2025-12-18",
+    "selectedTime": "14:00",
+    "consultationType": "technical",
+    "message": "hgsrgeg",
+    "submittedAt": "2025-12-02T13:01:38.877Z"
+  },
+  {
+    "id": "1764849510087",
+    "name": "liki fam",
+    "email": "shettylikith790@gmail.com",
+    "company": "ibm",
+    "phone": "08050036887",
+    "selectedDate": "2025-12-19",
+    "selectedTime": "14:00",
+    "consultationType": "strategy",
+    "message": "hiiii",
+    "submittedAt": "2025-12-04T11:58:30.087Z"
+  },
+  {
+    "id": "1764851883973",
+    "name": "liki fam",
+    "email": "shettylikith790@gmail.com",
+    "company": "ibm",
+    "phone": "08050036887",
+    "selectedDate": "",
+    "selectedTime": "",
+    "consultationType": "strategy",
+    "message": "ujbkub",
+    "submittedAt": "2025-12-04T12:38:03.973Z"
+  }
+]
